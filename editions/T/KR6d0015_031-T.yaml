@@ -8,10 +8,10 @@ body:
   hash: sha256:7afe04f3a74be206460da8141472174d626efae63fb960d8312bba34362b824f
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法華文句記卷第十中, id: KR6d0015_T_010b-juan-start, juan_n: 010b, jhead: 法華文句記卷第十中}
-  - {type: 品, offset: 8, content: 釋隨喜功德品, id: KR6d0015_T_010b-mulu-1, level: '1'}
-  - {type: 品, offset: 2702, content: 釋法師功德品, id: KR6d0015_T_010b-mulu-2, level: '1'}
-  - {type: 品, offset: 5065, content: 釋常不輕菩薩品, id: KR6d0015_T_010b-mulu-3, level: '1'}
-  - {type: 品, offset: 7990, content: 釋如來神力品, id: KR6d0015_T_010b-mulu-4, level: '1'}
+  - {type: 'cbeta:mulu', offset: 8, content: 釋隨喜功德品, id: KR6d0015_T_010b-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 2702, content: 釋法師功德品, id: KR6d0015_T_010b-mulu-2, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 5065, content: 釋常不輕菩薩品, id: KR6d0015_T_010b-mulu-3, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 7990, content: 釋如來神力品, id: KR6d0015_T_010b-mulu-4, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 8898, content: 法華文句記卷第十中, id: KR6d0015_T_010b-juan-end, juan_n: 010b, jhead: 法華文句記卷第十中}
 metadata:
   title: 法華文句記
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1719.xml
     old_id: T34n1719
-hash: sha256:bd28c8439a048b15644eb063b1d2f21674dd70a3316cd697a7235c34402918d3
+hash: sha256:dda7eca8282448fcacf4680e908dac914ba0629a3610869c08852463d0f2e6bd

@@ -5,8 +5,6 @@ markers:
   body:
   - {type: line-break, offset: 0, content: '', id: KR6d0015_T_006a-0255c05, ed: T, 'n': 0255c05}
   - {type: line-break, offset: 0, content: '', id: KR6d0015_T_006a-0255c06, ed: T, 'n': 0255c06}
-  - {type: xml-element, offset: 0, content: '', id: KR6d0015_T_017-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': author}}
-  - {type: xml-element, offset: 8, content: '', id: KR6d0015_T_017-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': author}}
   - {type: line-break, offset: 8, content: '', id: KR6d0015_T_006a-0255c07, ed: T, 'n': 0255c07}
   - {type: xml-element, offset: 8, content: '', id: pT34p0255c0701, name: p, role: open, attrs: {'xml:id': pT34p0255c0701}}
   - {type: punctuation, offset: 12, content: ，, id: KR6d0015_T_017-bkkpn1}
@@ -112,6 +110,7 @@ markers:
   - {type: punctuation, offset: 393, content: ；, id: KR6d0015_T_017-bkkpn77}
   - {type: line-break, offset: 397, content: '', id: KR6d0015_T_006a-0256a02, ed: T, 'n': 0256a02}
   - {type: punctuation, offset: 402, content: ，, id: KR6d0015_T_017-bkkpn78}
+  - {type: variant, offset: 404, length: 1, content: 頌, 大: 領}
   - {type: punctuation, offset: 408, content: ，, id: KR6d0015_T_017-bkkpn79}
   - {type: line-break, offset: 413, content: '', id: KR6d0015_T_006a-0256a03, ed: T, 'n': 0256a03}
   - {type: punctuation, offset: 414, content: ；, id: KR6d0015_T_017-bkkpn80}
@@ -1788,6 +1787,7 @@ markers:
   - {type: line-break, offset: 6190, content: '', id: KR6d0015_T_006a-0260a12, ed: T, 'n': 0260a12}
   - {type: punctuation, offset: 6195, content: 」, id: KR6d0015_T_017-bkkpn1319}
   - {type: punctuation, offset: 6196, content: ，, id: KR6d0015_T_017-bkkpn1320}
+  - {type: variant, offset: 6198, length: 1, content: 已, 大: 巳}
   - {type: punctuation, offset: 6204, content: ，, id: KR6d0015_T_017-bkkpn1321}
   - {type: line-break, offset: 6206, content: '', id: KR6d0015_T_006a-0260a13, ed: T, 'n': 0260a13}
   - {type: punctuation, offset: 6212, content: ，, id: KR6d0015_T_017-bkkpn1322}
@@ -2508,4 +2508,4 @@ markers:
   - {type: line-break, offset: 8752, content: '', id: KR6d0015_T_006a-0262a01, ed: T, 'n': 0262a01}
   - {type: line-break, offset: 8752, content: '', id: KR6d0015_T_006a-0262a02, ed: T, 'n': 0262a02}
   back: []
-hash: sha256:be0e70e9df36d5c3472f3d0588d0357bb643585cfcdc6e422e9b7cfce8e21a04
+hash: sha256:a73f3c531d44bba5427f8fc1f5fa90af2ec9aa4b70c903696972fc1cf16fd7a2

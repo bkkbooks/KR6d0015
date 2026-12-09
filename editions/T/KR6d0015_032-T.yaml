@@ -8,13 +8,13 @@ body:
   hash: sha256:6f24c5dbb1a696d5b933c2153bc937442f264e142b881ac3e5b302ed10577ac7
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法華文句記卷第十下, id: KR6d0015_T_010c-juan-start, juan_n: 010c, jhead: 法華文句記卷第十下}
-  - {type: 品, offset: 8, content: 釋囑累品, id: KR6d0015_T_010c-mulu-1, level: '1'}
-  - {type: 品, offset: 5130, content: 釋藥王品, id: KR6d0015_T_010c-mulu-2, level: '1'}
-  - {type: 品, offset: 6882, content: 釋妙音菩薩品, id: KR6d0015_T_010c-mulu-3, level: '1'}
-  - {type: 品, offset: 8332, content: 釋普門品, id: KR6d0015_T_010c-mulu-4, level: '1'}
-  - {type: 品, offset: 10483, content: 釋陀羅尼品, id: KR6d0015_T_010c-mulu-5, level: '1'}
-  - {type: 品, offset: 11014, content: 釋嚴王品, id: KR6d0015_T_010c-mulu-6, level: '1'}
-  - {type: 品, offset: 11783, content: 釋普賢品, id: KR6d0015_T_010c-mulu-7, level: '1'}
+  - {type: 'cbeta:mulu', offset: 8, content: 釋囑累品, id: KR6d0015_T_010c-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 5130, content: 釋藥王品, id: KR6d0015_T_010c-mulu-2, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 6882, content: 釋妙音菩薩品, id: KR6d0015_T_010c-mulu-3, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 8332, content: 釋普門品, id: KR6d0015_T_010c-mulu-4, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 10483, content: 釋陀羅尼品, id: KR6d0015_T_010c-mulu-5, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 11014, content: 釋嚴王品, id: KR6d0015_T_010c-mulu-6, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 11783, content: 釋普賢品, id: KR6d0015_T_010c-mulu-7, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 13207, content: 法華文句記卷第十下, id: KR6d0015_T_010c-juan-end, juan_n: 010c, jhead: 法華文句記卷第十下}
 metadata:
   title: 法華文句記
@@ -24,4 +24,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1719.xml
     old_id: T34n1719
-hash: sha256:dc1583c9fca32bf49faef4f87e595b770b0ab5507833fa23f4524ec345984a1e
+hash: sha256:8c383d753fd885edf3c823d967bfa266dd503dea8d1091cf4a33d21ff6737dfe

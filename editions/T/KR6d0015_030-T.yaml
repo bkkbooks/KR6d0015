@@ -9,7 +9,7 @@ body:
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法華文句記卷第十上, id: KR6d0015_T_010a-juan-start, juan_n: 010a, jhead: 法華文句記卷第十上}
   - {type: 'cbeta:mulu', offset: 8, content: '2', id: KR6d0015_T_010a-mulu-1, level: '2'}
-  - {type: 品, offset: 4576, content: 釋分別功德品, id: KR6d0015_T_010a-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 4576, content: 釋分別功德品, id: KR6d0015_T_010a-mulu-2, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 8920, content: 法華文句記卷第十上, id: KR6d0015_T_010a-juan-end, juan_n: 010a, jhead: 法華文句記卷第十上}
 metadata:
   title: 法華文句記
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1719.xml
     old_id: T34n1719
-hash: sha256:4d5ef147de49adcb5c87d1c6f8bee18aab0100ccfbbd8b73663fc40d80354211
+hash: sha256:347262c9d333b4337ae9d6ae0b2d73593e3a771ad6a6750c8c843c303d007a9b

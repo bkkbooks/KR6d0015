@@ -8,7 +8,7 @@ body:
   hash: sha256:eba1c5bd167f2c9af82c3db028f74a186e9c7c99497d4531569379dc0078076d
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法華文句記卷第五下, id: KR6d0015_T_005c-juan-start, juan_n: 005c, jhead: 法華文句記卷第五下}
-  - {type: 品, offset: 7466, content: 釋譬喻品, id: KR6d0015_T_005c-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 7466, content: 釋譬喻品, id: KR6d0015_T_005c-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:mulu', offset: 7466, content: '1', id: KR6d0015_T_005c-mulu-2, level: '2'}
   - {type: 'cbeta:juan-end', offset: 11164, content: 法華文句記卷第五下, id: KR6d0015_T_005c-juan-end, juan_n: 005c, jhead: 法華文句記卷第五下}
 metadata:
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1719.xml
     old_id: T34n1719
-hash: sha256:52e5c9d48422cfa7af76eda74a8ac08de3c31aef9e961e83da5b9c3c67998eaf
+hash: sha256:ec75e53819782c6334f1598717442641577cff112bba69c995c52807e54a0f5d

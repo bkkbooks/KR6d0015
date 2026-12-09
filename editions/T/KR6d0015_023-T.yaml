@@ -8,8 +8,8 @@ body:
   hash: sha256:c57a161cb164433275c206394ec8bfbf5d76581c1931169d564e4af06bcd4958
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法華文句記卷第八之一, id: KR6d0015_T_008a-juan-start, juan_n: 008a, jhead: 法華文句記卷第八之一}
-  - {type: 品, offset: 8, content: 釋授記品, id: KR6d0015_T_008a-mulu-1, level: '1'}
-  - {type: 品, offset: 1356, content: 釋化城喻品, id: KR6d0015_T_008a-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 8, content: 釋授記品, id: KR6d0015_T_008a-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 1356, content: 釋化城喻品, id: KR6d0015_T_008a-mulu-2, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 9927, content: 法華文句記卷第八, id: KR6d0015_T_008a-juan-end, juan_n: 008a, jhead: 法華文句記卷第八}
 metadata:
   title: 法華文句記
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1719.xml
     old_id: T34n1719
-hash: sha256:b8514e64fe7f669a8ccc13c45fa6bcface3ae6dc0e156731bef2bcceb56dd365
+hash: sha256:d43970fde57f44950f3623fa35c93a53bd4c8305b6b9594e2403a03857f1128f

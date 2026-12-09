@@ -8,7 +8,7 @@ body:
   hash: sha256:12a0b7abccfd8d1b1ae856b43ef2e5b4b2a911866a9ffbf8934ddd10ae51ca09
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法華文句記卷第三下, id: KR6d0015_T_003c-juan-start, juan_n: 003c, jhead: 法華文句記卷第三下}
-  - {type: 品, offset: 8, content: 釋方便品, id: KR6d0015_T_003c-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 8, content: 釋方便品, id: KR6d0015_T_003c-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:mulu', offset: 8, content: '1', id: KR6d0015_T_003c-mulu-2, level: '2'}
   - {type: 'cbeta:juan-end', offset: 7564, content: 法華文句記卷第三下, id: KR6d0015_T_003c-juan-end, juan_n: 003c, jhead: 法華文句記卷第三下}
 metadata:
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1719.xml
     old_id: T34n1719
-hash: sha256:5fa23a7d1415704e9550cf2d4fee92ae690f9b3195473edcd48f30222a6d8d19
+hash: sha256:4c01f7518c24577a677d925e04160eb21db3b01b156beb3d2c44d238671c1f4a

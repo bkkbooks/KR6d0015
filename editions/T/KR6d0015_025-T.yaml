@@ -8,7 +8,7 @@ body:
   hash: sha256:ac7886a4c8ddbcb07876cc64a74516bfe00f2b014652c9c9a4f99d5bbc99f9e7
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法華文句記卷第八之三, id: KR6d0015_T_008c-juan-start, juan_n: 008c, jhead: 法華文句記卷第八之三}
-  - {type: 品, offset: 8, content: 釋法師品, id: KR6d0015_T_008c-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 8, content: 釋法師品, id: KR6d0015_T_008c-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 7727, content: 法華文句記卷第八之三, id: KR6d0015_T_008c-juan-end, juan_n: 008c, jhead: 法華文句記卷第八之三}
 metadata:
   title: 法華文句記
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1719.xml
     old_id: T34n1719
-hash: sha256:393decbbb2b63b6a768d5c9f3ecbc7982610caf40b97c81b8047d963b87379f3
+hash: sha256:bc1af3820db896c10d42e226ecfd0a923abfeb0d073fd4f1a0ec2ee64a7d7c47

@@ -8,7 +8,7 @@ body:
   hash: sha256:914cbc1312a70c04af6469429c7a8af49b7786ce22a5e3b89710f0461ff982ba
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法華文句記卷第七下, id: KR6d0015_T_007c-juan-start, juan_n: 007c, jhead: 法華文句記卷第七下}
-  - {type: 品, offset: 8, content: 釋藥草喻品, id: KR6d0015_T_007c-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 8, content: 釋藥草喻品, id: KR6d0015_T_007c-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 11207, content: 法華文句記卷第七下, id: KR6d0015_T_007c-juan-end, juan_n: 007c, jhead: 法華文句記卷第七下}
 metadata:
   title: 法華文句記
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1719.xml
     old_id: T34n1719
-hash: sha256:0b35c7af43e407144a3cee7c44e72a62208f81583e6e00085962e6d79ea78fb5
+hash: sha256:b5d6139d34f44750575ecacb50afa1a03fa446a34880fdd9f505896baaeeaecf
